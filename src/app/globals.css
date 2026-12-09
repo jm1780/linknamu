@@ -3,21 +3,25 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --foreground: #3a2e26;
+  --bg-from: #fdf8f0; /* 크림 */
+  --bg-to: #fde2cf; /* 연한 살구 */
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --foreground: #f3e9df;
+    --bg-from: #1f1915;
+    --bg-to: #2e211a;
   }
 }
 
 body {
+  min-height: 100dvh;
   color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(160deg, var(--bg-from) 0%, var(--bg-to) 100%)
+    fixed;
+  word-break: keep-all;
 }
 
 @layer utilities {

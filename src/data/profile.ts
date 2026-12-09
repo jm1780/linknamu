@@ -13,9 +13,9 @@ export type Profile = {
 };
 
 export const profile: Profile = {
-  name: "홍길동",
-  bio: "한 줄 간략 소개를 여기에 적어 주세요.",
-  imageUrl: "/profile-placeholder.svg",
+  name: "김 개발",
+  bio: "풀스택 개발자| AI 개발에 관심이 많음",
+  imageUrl: "/lisboa.jpg",
 };
 
 export const links: LinkItem[] = [
